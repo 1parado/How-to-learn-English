@@ -1,0 +1,24 @@
+# Secrets and local config
+config.json
+.env
+.env.*
+!.env.example
+*.local
+
+# Runtime artifacts
+.ngrok.log
+.start-ngrok.ps1
+*.log
+npm-debug.log*
+
+# Local app data
+data/*
+!data/.gitkeep
+
+# Dependencies
+node_modules/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/

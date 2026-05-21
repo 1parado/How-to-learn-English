@@ -1,0 +1,22 @@
+{
+  "name": "english-coach-cli",
+  "version": "1.0.0",
+  "description": "程序员英语突围计划 - 专属教练 CLI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "log": "node index.js --log",
+    "review": "node index.js --weekly",
+    "reboot": "node index.js --reboot",
+    "status": "node index.js --status",
+    "coach": "node index.js --coach",
+    "edit": "node index.js --edit",
+    "help": "node index.js --help",
+    "serve": "node server.js",
+    "telegram": "node telegram-bot.js",
+    "telegram:auto": "powershell -ExecutionPolicy Bypass -File .\\start-telegram.ps1"
+  },
+  "keywords": ["english", "learning", "coach"],
+  "author": "",
+  "license": "MIT"
+}
